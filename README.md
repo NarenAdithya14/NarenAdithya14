@@ -15,6 +15,8 @@ will link each advisory here once it is published.
   ([GHSA-88v2-68vc-83xp](https://github.com/siyuan-note/siyuan/security/advisories/GHSA-88v2-68vc-83xp)).
 - **jsonata**: code execution through the transform operator
   ([GHSA-3x2j-862j-x779](https://github.com/jsonata-js/jsonata/security/advisories/GHSA-3x2j-862j-x779)).
+- **gptme**: the `GPTME_SANDBOX` sandbox was not applied to `background: true` shell jobs, fixed in 0.38.0
+  ([GHSA-vp49-9q4f-jmw4](https://github.com/gptme/gptme/security/advisories/GHSA-vp49-9q4f-jmw4)).
 - **ha-mcp** (Home Assistant MCP server): reported a bug in how service names were checked
   before dispatch. The maintainers fixed it in
   [#3149](https://github.com/homeassistant-ai/ha-mcp/pull/3149) and credited the report.
